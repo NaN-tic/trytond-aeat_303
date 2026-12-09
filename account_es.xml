@@ -606,7 +606,43 @@ contains the full copyright notices and license terms. -->
         <!-- [99] Last period, exonerated 390 - Delivery of Investment Domestic Operations -->
         <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_99_val1">
             <field name="mapping" ref="aeat_303_mapping_code_99" />
-            <field name="code" ref="account_es.base_entregas_bienes_inversion_99" />
+            <field name="code" ref="account_es.iva_dev_01_bi" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_99_val2">
+            <field name="mapping" ref="aeat_303_mapping_code_99" />
+            <field name="code" ref="account_es.iva_dev_01_modification_bi" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_99_val3">
+            <field name="mapping" ref="aeat_303_mapping_code_99" />
+            <field name="code" ref="account_es.iva_dev_04_10_bi" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_99_val4">
+            <field name="mapping" ref="aeat_303_mapping_code_99" />
+            <field name="code" ref="account_es.iva_dev_04_10_modification_bi" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_99_val5">
+            <field name="mapping" ref="aeat_303_mapping_code_99" />
+            <field name="code" ref="account_es.iva_dev_07_21_bi" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_99_val6">
+            <field name="mapping" ref="aeat_303_mapping_code_99" />
+            <field name="code" ref="account_es.iva_dev_07_21_modification_bi" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_99_val7">
+            <field name="mapping" ref="aeat_303_mapping_code_99" />
+            <field name="code" ref="account_es.base_extra_43_bi" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_99_val8">
+            <field name="mapping" ref="aeat_303_mapping_code_99" />
+            <field name="code" ref="account_es.base_extra_44_bi" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_99_val9">
+            <field name="mapping" ref="aeat_303_mapping_code_99" />
+            <field name="code" ref="account_es.base_intra_42_bi" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_99_val10">
+            <field name="mapping" ref="aeat_303_mapping_code_99" />
+            <field name="code" ref="account_es.base_rep_ex_bi" />
         </record>
     </data>
 </tryton>
