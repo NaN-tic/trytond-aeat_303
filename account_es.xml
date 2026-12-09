@@ -30,10 +30,26 @@ contains the full copyright notices and license terms. -->
             <field name="mapping" ref="aeat_303_mapping_code_01" />
             <field name="code" ref="account_es.iva_dev_01" />
         </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_01_val2">
+            <field name="mapping" ref="aeat_303_mapping_code_01" />
+            <field name="code" ref="account_es.iva_dev_01_bi" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_01_val3">
+            <field name="mapping" ref="aeat_303_mapping_code_01" />
+            <field name="code" ref="account_es.iva_dev_01_ser" />
+        </record>
         <!-- [03] - Régimen general IVA Devengado. Cuota 4% -->
         <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_03_val1">
             <field name="mapping" ref="aeat_303_mapping_code_03" />
             <field name="code" ref="account_es.iva_dev_03" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_03_val2">
+            <field name="mapping" ref="aeat_303_mapping_code_03" />
+            <field name="code" ref="account_es.iva_dev_03_bi" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_03_val3">
+            <field name="mapping" ref="aeat_303_mapping_code_03" />
+            <field name="code" ref="account_es.iva_dev_03_ser" />
         </record>
         <!-- [153] - Régimen general IVA Devengado. Base Imponible 5% -->
         <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_11_val1">
@@ -60,20 +76,52 @@ contains the full copyright notices and license terms. -->
             <field name="mapping" ref="aeat_303_mapping_code_04" />
             <field name="code" ref="account_es.iva_dev_04_10" />
         </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_04_val2">
+            <field name="mapping" ref="aeat_303_mapping_code_04" />
+            <field name="code" ref="account_es.iva_dev_04_10_bi" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_04_val3">
+            <field name="mapping" ref="aeat_303_mapping_code_04" />
+            <field name="code" ref="account_es.iva_dev_04_10_ser" />
+        </record>
         <!-- [06] - Régimen general IVA Devengado. Cuota 10% -->
         <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_06_val1">
             <field name="mapping" ref="aeat_303_mapping_code_06" />
             <field name="code" ref="account_es.iva_dev_06_10" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_06_val2">
+            <field name="mapping" ref="aeat_303_mapping_code_06" />
+            <field name="code" ref="account_es.iva_dev_06_10_bi" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_06_val3">
+            <field name="mapping" ref="aeat_303_mapping_code_06" />
+            <field name="code" ref="account_es.iva_dev_06_10_ser" />
         </record>
         <!-- [07] - Régimen general IVA Devengado. Base Imponible 21% -->
         <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_07_val1">
             <field name="mapping" ref="aeat_303_mapping_code_07" />
             <field name="code" ref="account_es.iva_dev_07_21" />
         </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_07_val2">
+            <field name="mapping" ref="aeat_303_mapping_code_07" />
+            <field name="code" ref="account_es.iva_dev_07_21_bi" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_07_val3">
+            <field name="mapping" ref="aeat_303_mapping_code_07" />
+            <field name="code" ref="account_es.iva_dev_07_21_ser" />
+        </record>
         <!-- [09] - Régimen general IVA Devengado. Cuota 21% -->
         <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_09_val1">
             <field name="mapping" ref="aeat_303_mapping_code_09" />
             <field name="code" ref="account_es.iva_dev_09_21" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_09_val2">
+            <field name="mapping" ref="aeat_303_mapping_code_09" />
+            <field name="code" ref="account_es.iva_dev_09_21_bi" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_09_val3">
+            <field name="mapping" ref="aeat_303_mapping_code_09" />
+            <field name="code" ref="account_es.iva_dev_09_21_ser" />
         </record>
         <!-- [10] - Adquisiciones intracomunitarias [Bienes corrientes]. Base Imponible -->
         <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_19_val1">
@@ -115,6 +163,10 @@ contains the full copyright notices and license terms. -->
             <field name="mapping" ref="aeat_303_mapping_code_45" />
             <field name="code" ref="account_es.baser_ispc_bi" />
         </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_45_val3">
+            <field name="mapping" ref="aeat_303_mapping_code_45" />
+            <field name="code" ref="account_es.baser_ispc_ser" />
+        </record>
         <!-- [13] - Inversión del sujeto pasivo compras. Cuota Devengado -->
         <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_46_val1">
             <field name="mapping" ref="aeat_303_mapping_code_46" />
@@ -124,6 +176,10 @@ contains the full copyright notices and license terms. -->
         <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_46_val2">
             <field name="mapping" ref="aeat_303_mapping_code_46" />
             <field name="code" ref="account_es.cuotar_ispc_bi" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_46_val3">
+            <field name="mapping" ref="aeat_303_mapping_code_46" />
+            <field name="code" ref="account_es.cuotar_ispc_ser" />
         </record>
         <!-- [14] - Modificacion Base Devengado -->
         <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_49_val1">
@@ -220,6 +276,14 @@ contains the full copyright notices and license terms. -->
             <field name="mapping" ref="aeat_303_mapping_code_22" />
             <field name="code" ref="account_es.bases_ispc" />
         </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_22_val7">
+            <field name="mapping" ref="aeat_303_mapping_code_22" />
+            <field name="code" ref="account_es.iva_ded_interiores_ser_base" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_22_val8">
+            <field name="mapping" ref="aeat_303_mapping_code_22" />
+            <field name="code" ref="account_es.bases_ispc_ser" />
+        </record>
         <!-- [29] - Cuotas soportadas operaciones interiores corrientes -->
         <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_23_val1">
             <field name="mapping" ref="aeat_303_mapping_code_23" />
@@ -229,6 +293,14 @@ contains the full copyright notices and license terms. -->
         <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_23_val2">
             <field name="mapping" ref="aeat_303_mapping_code_23" />
             <field name="code" ref="account_es.cuotas_ispc" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_23_val7">
+            <field name="mapping" ref="aeat_303_mapping_code_23" />
+            <field name="code" ref="account_es.iva_ded_interiores_ser_cuota" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_23_val8">
+            <field name="mapping" ref="aeat_303_mapping_code_23" />
+            <field name="code" ref="account_es.cuotas_ispc_ser" />
         </record>
         <!-- [30] - Base operaciones interiores bienes inversión 4% -->
         <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_24_val1">
@@ -345,6 +417,14 @@ contains the full copyright notices and license terms. -->
             <field name="mapping" ref="aeat_303_mapping_code_30" />
             <field name="code" ref="account_es.iva_ded_30_21" />
         </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_30_val4">
+            <field name="mapping" ref="aeat_303_mapping_code_30" />
+            <field name="code" ref="account_es.iva_ded_30_2" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_30_val5">
+            <field name="mapping" ref="aeat_303_mapping_code_30" />
+            <field name="code" ref="account_es.iva_ded_30_75" />
+        </record>
         <!-- [36] - Adquisiciones intracomunitarias 4% [Servicios] (Base Deducible) -->
         <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_22_val4">
             <field name="mapping" ref="aeat_303_mapping_code_30" />
@@ -374,6 +454,14 @@ contains the full copyright notices and license terms. -->
         <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_31_val3">
             <field name="mapping" ref="aeat_303_mapping_code_31" />
             <field name="code" ref="account_es.iva_ded_31_21" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_31_val4">
+            <field name="mapping" ref="aeat_303_mapping_code_31" />
+            <field name="code" ref="account_es.iva_ded_31_2" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_31_val5">
+            <field name="mapping" ref="aeat_303_mapping_code_31" />
+            <field name="code" ref="account_es.iva_ded_31_75" />
         </record>
         <!-- [37] - Adquisiciones intracomunitarias 4% [Servicios] (Cuota Deducible) -->
         <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_23_val4">
@@ -459,6 +547,10 @@ contains the full copyright notices and license terms. -->
             <field name="mapping" ref="aeat_303_mapping_code_47" />
             <field name="code" ref="account_es.base_no_sujeto_localizacion_servicios" />
         </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_47_val3">
+            <field name="mapping" ref="aeat_303_mapping_code_47" />
+            <field name="code" ref="account_es.base_no_sujeto_localizacion_bienes" />
+        </record>
         <!-- [122] - Inversión del sujeto pasivo (Clientes) -->
         <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_44_val1">
             <field name="mapping" ref="aeat_303_mapping_code_44" />
@@ -543,6 +635,22 @@ contains the full copyright notices and license terms. -->
         <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_80_val12">
             <field name="mapping" ref="aeat_303_mapping_code_80" />
             <field name="code" ref="account_es.iva_dev_07_21_modification" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_80_val13">
+            <field name="mapping" ref="aeat_303_mapping_code_80" />
+            <field name="code" ref="account_es.iva_dev_rg_base_bi" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_80_val14">
+            <field name="mapping" ref="aeat_303_mapping_code_80" />
+            <field name="code" ref="account_es.iva_dev_rg_base_modification_bi" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_80_val15">
+            <field name="mapping" ref="aeat_303_mapping_code_80" />
+            <field name="code" ref="account_es.iva_dev_rg_base_ser" />
+        </record>
+        <record model="aeat.303.mapping-account.tax.code.template" id="aeat_303_mapping_code_80_val16">
+            <field name="mapping" ref="aeat_303_mapping_code_80" />
+            <field name="code" ref="account_es.iva_dev_rg_base_modification_ser" />
         </record>
         <!-- [81] Last period, exonerated 390 - Special Cash Criteria -->
         <!-- [93] Last period, exonerated 390 - Intracommunity deliveries of goods and services -->
