@@ -12,7 +12,7 @@ from trytond.modules.account_invoice.tests.tools import (
 from trytond.modules.company.tests.tools import create_company, get_company
 from trytond.modules.currency.tests.tools import get_currency
 from trytond.tests.test_tryton import drop_db
-from trytond.tests.tools import activate_modules
+from trytond.modules.account_es.tests.tools import activate_es_modules, get_tax
 
 
 class Test(unittest.TestCase):
@@ -40,7 +40,7 @@ class Test(unittest.TestCase):
         today = datetime.date.today()
 
         # Install aeat_303
-        activate_modules(['aeat_303', 'account_es', 'account_invoice'])
+        activate_es_modules(['aeat_303', 'account_es', 'account_invoice'])
 
         # Create company
         eur = get_currency('EUR')
@@ -100,26 +100,13 @@ class Test(unittest.TestCase):
         party.save()
 
         # Create account category
-        Tax = Model.get('account.tax')
         ProductCategory = Model.get('product.category')
         account_category = ProductCategory(name="Account Category")
         account_category.accounting = True
         account_category.account_expense = expense
         account_category.account_revenue = revenue
-        tax, = Tax.find([
-            ('group.kind', '=', 'sale'),
-            ('name', '=', 'IVA 21%'),
-            ('parent', '=', None),
-        ],
-                        limit=1)
-        account_category.customer_taxes.append(tax)
-        tax, = Tax.find([
-            ('group.kind', '=', 'purchase'),
-            ('name', '=', 'IVA Deducible 21% (operaciones corrientes)'),
-            ('parent', '=', None),
-        ],
-                        limit=1)
-        account_category.supplier_taxes.append(tax)
+        account_category.customer_taxes.append(get_tax('iva_rep_21_ser'))
+        account_category.supplier_taxes.append(get_tax('iva_sop_21_ser'))
         account_category.save()
 
         # Create product
@@ -164,12 +151,7 @@ class Test(unittest.TestCase):
         line.description = 'Test 2'
         line.quantity = 1
         line.unit_price = Decimal(40)
-        tax, = Tax.find([
-            ('group.kind', '=', 'sale'),
-            ('name', '=', 'IVA 21%'),
-            ('parent', '=', None),
-            ], limit=1)
-        line.taxes.append(tax)
+        line.taxes.append(get_tax('iva_rep_21_ser'))
         self.assertEqual(line.amount, Decimal('40.00'))
         invoice.click('post')
 
