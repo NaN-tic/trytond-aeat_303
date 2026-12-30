@@ -1420,8 +1420,8 @@ msgid ""
 "The Exonerated Model 390 field could be 'YES' or 'NO' only for periods '12' "
 "or '4T', check report with ID: %(report)s"
 msgstr ""
-"El campo Exonerados de presentar el modelo 390 sólo puede ser 'SI' o 'NO' "
-"para pos periodos '12' o '4T'. Revisa el registro con ID: %s(report)s"
+"El campo de exoneración del modelo 390 solo puede ser «Sí» o «No» para los "
+"períodos «12» o «4T». Revise el registro con identificador %(report)s."
 
 msgctxt "model:ir.message,text:msg_invalid_prorrata_percent"
 msgid ""
@@ -1924,3 +1924,62 @@ msgstr "Cuota soportada:"
 msgctxt "view:aeat.303.report:"
 msgid "Tax:"
 msgstr "Cuota:"
+
+msgctxt "field:aeat.303.report,amount_to_compensate:"
+msgid "Amount To Compensate"
+msgstr "Importe a compensar"
+
+msgctxt "field:aeat.303.report,fiscalyear:"
+msgid "Fiscal Year"
+msgstr "Ejercicio fiscal"
+
+msgctxt ""
+"field:aeat.303.report,preprorrata_deductible_investment_domestic_operations_tax:"
+msgid "Pre-Prorrata Deductible Current Domestic Operations Tax"
+msgstr ""
+"Impuesto deducible por operaciones interiores corrientes antes de la "
+"prorrata"
+
+msgctxt "model:account.configuration.aeat303,string:"
+msgid "Account Configuration Aeat303"
+msgstr "Configuración de Cuenta AEAT 303"
+
+msgctxt "model:aeat.303.mapping,string:"
+msgid "Aeat 303 Mapping"
+msgstr "Mapeo Códigos Impuestos AEAT 303"
+
+msgctxt "model:aeat.303.mapping-account.tax.code,string:"
+msgid "Aeat 303 Mapping - Account Tax Code"
+msgstr "Relación Mapeo AEAT303 Códigos de impuesto"
+
+msgctxt "model:aeat.303.mapping-account.tax.code.template,string:"
+msgid "Aeat 303 Mapping - Account Tax Code Template"
+msgstr "Relación Mapeo AEAT303 Códigos de impuesto"
+
+msgctxt "model:aeat.303.prorrata.mapping,string:"
+msgid "Aeat 303 Prorrata Mapping"
+msgstr "Mapeo Prorrata AEAT 303"
+
+msgctxt "model:aeat.303.prorrata.mapping-account.tax.code,string:"
+msgid "Aeat 303 Prorrata Mapping - Account Tax Code"
+msgstr "Relación Mapeo Prorrata AEAT 303 Codigo Impuesto"
+
+msgctxt "model:aeat.303.prorrata.mapping-account.tax.code.template,string:"
+msgid "Aeat 303 Prorrata Mapping - Account Tax Code Template"
+msgstr "Relación Plantilla Mapeo Prorrata AEAT 303 Codigo Impuesto"
+
+msgctxt "model:aeat.303.prorrata.mapping.template,string:"
+msgid "Aeat 303 Prorrata Mapping Template"
+msgstr "Plantilla Mapeo Prorrata AEAT 303 Codigo Impuesto"
+
+msgctxt "model:aeat.303.report,string:"
+msgid "Aeat 303 Report"
+msgstr "Informe AEAT 303"
+
+msgctxt "model:aeat.303.template.mapping,string:"
+msgid "Aeat 303 Template Mapping"
+msgstr "Relación Mapeo AEAT303 Plantilla códigos de impuesto"
+
+msgctxt "view:company.company:"
+msgid "303"
+msgstr "303"
